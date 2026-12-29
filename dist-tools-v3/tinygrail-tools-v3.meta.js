@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Tinygrail Magic 工具集
 // @namespace
-// @version      2.1.0
+// @version      2.1.1
 // @author
 // @description  买入挂单金额与自动补单 / 竞拍查询 / 建塔补充 / 虚空道标 / 星光碎片
 // @icon         https://tinygrail.com/favicon.ico
